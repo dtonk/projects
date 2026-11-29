@@ -17,27 +17,8 @@
   <nav class="nav">
     <div class="nav__inner">
       <a href="index.html" class="nav__logo">Lower <span class="accent">Technology</span></a>
-      <ul class="nav__links">
-        <li><a href="services.html">Services</a></li>
-        <li><a href="products.html">Products</a></li>
-        <li><a href="community.html">Community</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-      <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
     </div>
   </nav>
-  <div class="nav__mobile" id="mobile-menu">
-    <ul>
-      <li><a href="services.html">Services</a></li>
-      <li><a href="products.html">Products</a></li>
-      <li><a href="community.html">Community</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </div>
 
   <!-- Hero -->
   <section class="hero">
@@ -49,10 +30,6 @@
     <p class="hero__tagline">
       Data Operations and Architecture<span class="cursor">_</span>
     </p>
-    <div class="hero__ctas">
-      <a href="services.html" class="btn btn--primary">Our Services</a>
-      <a href="contact.html" class="btn btn--outline">Get in Touch</a>
-    </div>
   </section>
 
   <hr class="divider">
@@ -92,9 +69,6 @@
           </p>
         </div>
       </div>
-      <div style="margin-top:32px; text-align:center;">
-        <a href="services.html" class="btn btn--outline">See All Services</a>
-      </div>
     </div>
   </section>
 
@@ -102,24 +76,9 @@
   <footer class="footer">
     <div class="footer__inner">
       <span class="footer__brand">Lower Technology LLC</span>
-      <ul class="footer__links">
-        <li><a href="services.html">Services</a></li>
-        <li><a href="products.html">Products</a></li>
-        <li><a href="community.html">Community</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
       <span class="footer__copy">&copy; 2026 Lower Technology LLC</span>
     </div>
   </footer>
 
-<script>
-  const btn = document.getElementById('hamburger');
-  const menu = document.getElementById('mobile-menu');
-  btn.addEventListener('click', () => {
-    btn.classList.toggle('open');
-    menu.classList.toggle('open');
-  });
-</script>
 </body>
 </html>
