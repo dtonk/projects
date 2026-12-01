@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T05:24:38.108904+00:00",
+  "updated": "2026-12-01T09:41:30.264375+00:00",
   "jobs": [
     {
       "id": "3743990017079306",
@@ -99,17 +99,6 @@
       "department": "City Administrator",
       "ref_num": "RTF0168456-01125064",
       "released_date": "2026-11-14T03:07:54.983Z"
-    },
-    {
-      "id": "3743990016774675",
-      "title": "Salesforce Developer - Office of the Assessor-Recorder (1042)",
-      "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016774675",
-      "class_code": "1042",
-      "class_label": "1042-IS Engineer-Journey",
-      "employment_type": "Permanent Exempt",
-      "department": "Assessor - Recorder",
-      "ref_num": "RTF0169379-01139712",
-      "released_date": "2026-11-10T19:52:53.829Z"
     },
     {
       "id": "3743990016698626",
