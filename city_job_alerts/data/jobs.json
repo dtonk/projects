@@ -1,6 +1,61 @@
 {
-  "updated": "2026-12-03T20:49:55.990670+00:00",
+  "updated": "2026-12-04T10:29:45.568416+00:00",
   "jobs": [
+    {
+      "id": "3743990017239066",
+      "title": "Senior Solutions Engineer (1043) - Department of Technology, Enterprise Applications",
+      "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017239066",
+      "class_code": "1043",
+      "class_label": "1043-IS Engineer-Senior",
+      "employment_type": "Permanent Exempt",
+      "department": "Technology",
+      "ref_num": "RTF0160349-01156811",
+      "released_date": "2026-12-04T02:11:21.340Z"
+    },
+    {
+      "id": "3743990017233774",
+      "title": "PermitSF Permitting Transformation Lead (1054 Technology Analyst/Designer \u2013 Principal)",
+      "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017233774",
+      "class_code": "1054",
+      "class_label": "1054-IS Business Analyst-Principal",
+      "employment_type": "Temporary Exempt",
+      "department": "City Planning",
+      "ref_num": "RTF0169802-01160289",
+      "released_date": "2026-12-03T21:04:41.783Z"
+    },
+    {
+      "id": "3743990017234026",
+      "title": "PermitSF Training & Change Management Lead (1054 Technology Analyst/Designer \u2013 Principal)",
+      "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017234026",
+      "class_code": "1054",
+      "class_label": "1054-IS Business Analyst-Principal",
+      "employment_type": "Temporary Exempt",
+      "department": "City Planning",
+      "ref_num": "RTF0169805-01160290",
+      "released_date": "2026-12-03T21:03:53.044Z"
+    },
+    {
+      "id": "3743990017233896",
+      "title": "PermitSF Permitting Transformation Senior Specialist (1053 Technology Analyst/Designer-Senior)",
+      "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017233896",
+      "class_code": "1053",
+      "class_label": "1053-IS Business Analyst-Senior",
+      "employment_type": "Temporary Exempt",
+      "department": "City Planning",
+      "ref_num": "RTF0169790-01160285",
+      "released_date": "2026-12-03T21:02:32.764Z"
+    },
+    {
+      "id": "3743990017233691",
+      "title": "PermitSF Portal Project Manager (1053 Technology Analyst/Designer-Senior)",
+      "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017233691",
+      "class_code": "1053",
+      "class_label": "1053-IS Business Analyst-Senior",
+      "employment_type": "Temporary Exempt",
+      "department": "City Planning",
+      "ref_num": "RTF0169794-01160287",
+      "released_date": "2026-12-03T21:00:58.954Z"
+    },
     {
       "id": "3743990017174426",
       "title": "DEPUTY DIRECTOR OF INNOVATION AND STRATEGIC DESIGN - MAYOR'S OFFICE OF INNOVATION 9978",
@@ -77,50 +132,6 @@
       "department": "Homelessness and Supportive Housing",
       "ref_num": "REF60583R",
       "released_date": "2026-11-24T17:19:55.415Z"
-    },
-    {
-      "id": "3743990017005526",
-      "title": "PermitSF Permitting Transformation Lead (1054 Technology Analyst/Designer \u2013 Principal)",
-      "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017005526",
-      "class_code": "1054",
-      "class_label": "1054-IS Business Analyst-Principal",
-      "employment_type": "Temporary Exempt",
-      "department": "City Planning",
-      "ref_num": "RTF0169802-01160289",
-      "released_date": "2026-11-20T17:50:22.989Z"
-    },
-    {
-      "id": "3743990017004620",
-      "title": "PermitSF Portal Project Manager (1053 Technology Analyst/Designer-Senior)",
-      "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017004620",
-      "class_code": "1053",
-      "class_label": "1053-IS Business Analyst-Senior",
-      "employment_type": "Temporary Exempt",
-      "department": "City Planning",
-      "ref_num": "RTF0169794-01160287",
-      "released_date": "2026-11-20T17:49:24.968Z"
-    },
-    {
-      "id": "3743990017005256",
-      "title": "PermitSF Permitting Transformation Senior Specialist (1053 Technology Analyst/Designer-Senior)",
-      "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017005256",
-      "class_code": "1053",
-      "class_label": "1053-IS Business Analyst-Senior",
-      "employment_type": "Temporary Exempt",
-      "department": "City Planning",
-      "ref_num": "RTF0169790-01160285",
-      "released_date": "2026-11-20T17:47:34.901Z"
-    },
-    {
-      "id": "3743990017004254",
-      "title": "PermitSF Training & Change Management Lead (1054 Technology Analyst/Designer \u2013 Principal)",
-      "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017004254",
-      "class_code": "1054",
-      "class_label": "1054-IS Business Analyst-Principal",
-      "employment_type": "Temporary Exempt",
-      "department": "City Planning",
-      "ref_num": "RTF0169805-01160290",
-      "released_date": "2026-11-20T17:45:21.816Z"
     },
     {
       "id": "3743990016946036",
